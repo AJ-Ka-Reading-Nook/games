@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game Arcade</title>
+<meta name="description" content="Ten browser games in one place.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;font-family:Inter,system-ui,sans-serif;color:#eef1ff;
+background:radial-gradient(1200px 600px at 10% -10%,#3b2a8a55,transparent 60%),radial-gradient(900px 500px at 110% 10%,#0aa8c755,transparent 60%),#0c0e1a}
+header{text-align:center;padding:64px 20px 28px}
+h1{font-family:Bungee,Inter,sans-serif;font-size:clamp(40px,8vw,84px);margin:0;letter-spacing:2px;
+background:linear-gradient(90deg,#ffd166,#ff6b9a,#7b5cff,#3fd0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:10px 0 0;color:#aab1d6;font-size:18px}
+.grid{max-width:1180px;margin:0 auto;padding:12px 20px 70px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;
+background:#161a2e;border:1px solid #262c4a;transition:transform .18s,box-shadow .18s,border-color .18s;
+animation:pop .45s both;animation-delay:calc(var(--i)*45ms)}
+.card:hover,.card:focus-visible{transform:translateY(-5px);border-color:var(--c1);box-shadow:0 14px 34px -10px var(--c1);outline:none}
+.art{height:140px;display:grid;place-items:center;background:linear-gradient(135deg,var(--c1),var(--c2));position:relative;overflow:hidden}
+.art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,#ffffff14 0 12px,transparent 12px 24px)}
+.art span{font-family:Bungee,sans-serif;font-size:54px;color:#fff;text-shadow:0 4px 0 #0003;position:relative;z-index:1}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.genre{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:var(--c1)}
+h2{margin:6px 0 8px;font-size:20px;font-weight:800}
+p{margin:0;color:#b5bbdd;font-size:14.5px;line-height:1.45;flex:1}
+.play{margin-top:14px;align-self:flex-start;font-weight:800;padding:8px 16px;border-radius:999px;color:#0c0e1a;
+background:linear-gradient(90deg,var(--c1),var(--c2))}
+footer{text-align:center;color:#6b7299;font-size:13px;padding:0 20px 40px}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.card{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>GAME ARCADE</h1>
+  <p>Ten games. Pick one and play.</p>
+</header>
+<main class="grid">
+    <a class="card" href="skydrop/index.html" style="--c1:#3fa9ff;--c2:#7b5cff;--i:0">
+      <div class="art"><span>S</span></div>
+      <div class="body">
+        <div class="genre">Battle royale</div>
+        <h2>SKYDROP</h2>
+        <p>Drop from the sky, loot up and be the last one standing. 20+ modes from Box Fights to Floor is Lava.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="help-me/index.html" style="--c1:#ff5a5f;--c2:#ffb238;--i:1">
+      <div class="art"><span>HM</span></div>
+      <div class="body">
+        <div class="genre">Party obstacle course</div>
+        <h2>HELP ME! Tournament</h2>
+        <p>The wobbliest, rudest obstacle-course battle royale. Help others up, or push them off.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="pet-pals/index.html" style="--c1:#ff7ac6;--c2:#ffd166;--i:2">
+      <div class="art"><span>PP</span></div>
+      <div class="body">
+        <div class="genre">Pet collector</div>
+        <h2>Pet Pals Paradise</h2>
+        <p>Hatch eggs, send your pets after coin piles, rebirth and unlock new worlds.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="hatchling/index.html" style="--c1:#38d39f;--c2:#2fb4ff;--i:3">
+      <div class="art"><span>HH</span></div>
+      <div class="body">
+        <div class="genre">Pet collector</div>
+        <h2>Hatchling Hoard</h2>
+        <p>Hatch, equip and upgrade a hoard of pets. Daily quests, a reward wheel and rebirths.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="forge/index.html" style="--c1:#ff7a2f;--c2:#ffcf3f;--i:4">
+      <div class="art"><span>EF</span></div>
+      <div class="body">
+        <div class="genre">Tycoon</div>
+        <h2>Elemental Forge Tycoon</h2>
+        <p>Build your forge, buy elemental powers, collect pets and level everything to 10.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="gloamwick/index.html" style="--c1:#9b7bff;--c2:#40e0d0;--i:5">
+      <div class="art"><span>G</span></div>
+      <div class="body">
+        <div class="genre">Rhythm action</div>
+        <h2>Gloamwick</h2>
+        <p>Every bug and robot moves on the beat. Guard your lanterns and learn their rhythms.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="clockwork/index.html" style="--c1:#c9853a;--c2:#8bd450;--i:6">
+      <div class="art"><span>CC</span></div>
+      <div class="body">
+        <div class="genre">Tactics puzzle</div>
+        <h2>Clockwork Critters: Acorn Heist</h2>
+        <p>Turn-based heist. Sneak your critters past the guards and into the pantry.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="rust-canopy/index.html" style="--c1:#b5562c;--c2:#5fae5a;--i:7">
+      <div class="art"><span>TR</span></div>
+      <div class="body">
+        <div class="genre">Action adventure</div>
+        <h2>The Rust Canopy</h2>
+        <p>Grapple, glide and fix machines in a dying tree-city, then bring down the Harvester of Boughs.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="iron/index.html" style="--c1:#7f8c99;--c2:#4caf50;--i:8">
+      <div class="art"><span>IC</span></div>
+      <div class="body">
+        <div class="genre">Squad tactics</div>
+        <h2>Iron &amp; Chlorophyll</h2>
+        <p>Lead four operatives through a breach at Sector 9. Turn-based, with gas, fog and cover.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+    <a class="card" href="small-fry/index.html" style="--c1:#1ec8e0;--c2:#2864ff;--i:9">
+      <div class="art"><span>SF</span></div>
+      <div class="body">
+        <div class="genre">Arcade</div>
+        <h2>Small Fry</h2>
+        <p>You are the smallest fish on the reef. Eat smaller fish, dodge bigger ones, and grow.</p>
+        <div class="play">Play &rarr;</div>
+      </div>
+    </a>
+</main>
+<footer>Your progress saves in this browser. Best played on a computer with a keyboard and mouse.</footer>
+</body>
+</html>
